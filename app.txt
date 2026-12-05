@@ -1,3 +1,6 @@
 This is my original code
 
 version 2: code
+
+i =10
+j =20
