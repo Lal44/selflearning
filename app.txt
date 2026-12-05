@@ -1,3 +1,14 @@
-This is my original code
+#!/bin/bash
 
-version 2: code
+echo "===== Memory Status ====="
+free -h
+
+echo ""
+echo "===== Memory Usage Percentage ====="
+
+total=$(free | awk '/Mem:/ {print $2}')
+used=$(free | awk '/Mem:/ {print $3}')
+
+usage=$(awk "BEGIN {printf \"%.2f\", ($used/$total)*100}")
+
+echo "Memory Used: $usage%"
