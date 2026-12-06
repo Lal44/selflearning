@@ -1,7 +1,7 @@
 #!/bin/bash
 
 i =10
-j =20
+j =30
 =======
 echo "===== Memory Status ====="
 free -h
